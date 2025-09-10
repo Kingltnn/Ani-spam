@@ -1,0 +1,6 @@
+# Dependencies
+/node_modules
+
+# Sensitive files
+AniGame/tokens.txt
+AniGame/tokens.AutoTexter
